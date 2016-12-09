@@ -1,3 +1,5 @@
+### Automatic infrared turret
+
 This goal of this project is to track a heat signature denoted by infrared output.  To do this we are using several components working together for an entire solution.  The current version of the turret uses the following modules:
 
 * IR sensor
