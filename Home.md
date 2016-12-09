@@ -1,1 +1,0 @@
-This project was initially created as an electrical engineering embedded systems class project.  
